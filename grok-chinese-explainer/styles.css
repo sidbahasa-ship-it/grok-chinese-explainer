@@ -1,0 +1,52 @@
+.grok-container {
+    margin: 8px 0 4px 0;
+    padding: 0 12px;
+}
+
+.grok-explain-btn {
+    background: linear-gradient(90deg, #1da1f2, #0d8ddb);
+    color: white;
+    border: none;
+    border-radius: 9999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+    .grok-explain-btn:hover {
+        background: linear-gradient(90deg, #1a91da, #0b7bb8);
+        transform: translateY(-1px);
+    }
+
+    .grok-explain-btn:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+.grok-explanation {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: #f7f9f9;
+    border: 1px solid #cfd9de;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #0f1419;
+    white-space: pre-wrap;
+}
+
+    .grok-explanation .error {
+        color: #f4212e;
+    }
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .grok-explanation {
+        background: #16181c;
+        border-color: #2f3336;
+        color: #e7e9ea;
+    }
+}

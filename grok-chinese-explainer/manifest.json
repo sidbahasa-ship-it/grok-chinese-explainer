@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Grok Chinese Explainer for X",
+  "version": "1.0.0",
+  "description": "Explains Chinese characters and phrases in X posts using Grok API (pinyin + English).",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://api.x.ai/*",
+    "https://x.com/*",
+    "https://twitter.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [ "content.js" ],
+      "css": [ "styles.css" ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Grok Chinese Explainer"
+  }
+}
